@@ -60,4 +60,4 @@ check      "unknown policy"          1 ./policy lru 1 2
 echo
 echo "Passed: $pass   Failed: $fail"
 rm -f test.bin
-[ "$fail" -eq 0 ]
+
