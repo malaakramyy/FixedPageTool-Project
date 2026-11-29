@@ -12,13 +12,16 @@ The checksum detects corrupted pages. Two adaptive page-replacement policies
 - policy.c : Working Set and PFF simulation
 - gui.py   : dark Tkinter GUI that runs the C programs
 - test.sh  : automatic tests (normal, edge, error cases)
+  
 
 ## Prerequisites
 Linux or WSL (Ubuntu) with: gcc, python3, python3-tk
 
+
 ## Build
     gcc -Wall -o pageio main.c pageio.c
     gcc -Wall -o policy policy.c
+    
 
 ## Run (command line)
     ./pageio write data.bin 0 "hello"
@@ -26,18 +29,22 @@ Linux or WSL (Ubuntu) with: gcc, python3, python3-tk
     ./pageio verify data.bin 0
     ./policy ws 3 1 2 3 1 2 4 1 2 5     # Working Set, window = 3
     ./policy pff 1 2 3 1 2 4 1 2 5      # PFF
+    
 
 ## Run (GUI)
     python3 gui.py
 (build the C programs first)
 
+
 ## Tests
     bash test.sh
 It builds the programs, runs all tests and prints PASS / FAIL for each one.
 
+
 ## Exit codes
 0 = OK, 1 = bad usage or file error, 2 = page not in file,
 3 = corrupted page, 4 = text too long.
+
 
 ## Known limitations
 - Policies are simulations on a list of page numbers (not connected to the file).
