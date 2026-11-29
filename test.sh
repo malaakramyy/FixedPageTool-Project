@@ -62,3 +62,4 @@ echo "Passed: $pass   Failed: $fail"
 rm -f test.bin
 [ "$fail" -eq 0 ]
 [ "$fail" -eq 0 ][ "$fail" -eq 0 ][ "$fail" -eq 0 ][ "$fail" -eq 0 ][ "$fail" -eq 0 ]
+[ "$fail" -eq 0 ][ "$fail" -eq 0 ][ "$fail" -eq 0 ][ "$fail" -eq 0 ][ "$fail" -eq 0 ]
