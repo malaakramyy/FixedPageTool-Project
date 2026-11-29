@@ -109,4 +109,6 @@ int main(int argc, char *argv[]) {
     if (use_ws) working_set(refs, n, w);
     else pff(refs, n);
     return 0;
-}
+}if (use_ws) working_set(refs, n, w);
+    else pff(refs, n);
+    return 0;
